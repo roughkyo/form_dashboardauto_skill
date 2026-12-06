@@ -1,0 +1,7 @@
+interface:
+  display_name: "구글 설문·시트 실시간 대시보드 자동화"
+  short_description: "구글 폼·시트·학년/반 탭 분리 및 리퀴드 글래스 실시간 대시보드 원스톱 구축"
+  default_prompt: "$form_dashboardauto 스킬을 사용해 학교 일반용 또는 다목적 구글 설문·시트·실시간 대시보드를 자동 구축해줘."
+
+policy:
+  allow_implicit_invocation: true

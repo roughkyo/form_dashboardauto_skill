@@ -1,0 +1,17 @@
+# 개인정보·민감 파일 제외
+**/*명단*
+**/*명렬*
+**/*roster*
+**/*student*
+**/*learner*
+*.xlsx
+*.xls
+.env
+.env.*
+credentials.json
+token.json
+.clasprc.json
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
